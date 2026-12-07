@@ -145,3 +145,11 @@
     width: 90%; /* Adjust as needed */
   }
 }
+
+/* Background image for the Paradise Nursery landing page */
+.background-image {
+  background-image: url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1600');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
